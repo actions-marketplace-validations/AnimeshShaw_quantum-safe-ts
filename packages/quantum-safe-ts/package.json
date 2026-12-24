@@ -124,7 +124,7 @@
   "devDependencies": {
     "@noble/post-quantum": "^0.7.1",
     "@types/node": "^26.6.4",
-    "fast-check": "^4.10.2",
+    "fast-check": "^5.0.1",
     "tsup": "^9.0.0",
     "typescript": "~5.9",
     "vitest": "^5.0.3"
