@@ -1,6 +1,6 @@
 {
   "name": "quantum-safe-ts",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Hybrid post-quantum cryptography for TypeScript and JavaScript: ML-KEM, ML-DSA, SLH-DSA, hybrid envelopes and signatures. Rust core compiled to WASM, wire-compatible with quantum-safe-py.",
   "license": "Apache-2.0",
   "author": "Animesh Shaw",
@@ -123,11 +123,11 @@
   },
   "devDependencies": {
     "@noble/post-quantum": "^0.7.1",
-    "@types/node": "^26.6.4",
-    "fast-check": "^4.10.2",
+    "@types/node": "^26.6.11",
+    "fast-check": "^4.11.0",
     "tsup": "^9.0.0",
     "typescript": "~5.9",
-    "vitest": "^5.0.3"
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "esbuild": "^0.28.1"
